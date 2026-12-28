@@ -15,19 +15,26 @@ The embedded core currently follows `sing-box v1.13.14`. Existing Web management
 
 > Use this project only where it is legal to do so. You are responsible for the configuration you deploy and the traffic carried by it.
 
+## Official app
+
+<p align="center">
+  <strong>SUI Next for singbox</strong> is now available on the App Store.<br><br>
+  <a href="https://apps.apple.com/app/id6838594447"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" height="52" alt="Download on the App Store"></a>
+</p>
+
 ## Screenshots
 
-<p>
-  <img src="docs/screenshots/iphone-1-home.png" width="220" alt="iPhone home">
-  <img src="docs/screenshots/iphone-2-users.png" width="220" alt="iPhone users">
-  <img src="docs/screenshots/iphone-3-outbounds.png" width="220" alt="iPhone outbounds">
-</p>
+### iPhone
 
-<p>
-  <img src="docs/screenshots/mac-1-overview.png" width="640" alt="Mac overview">
-</p>
+| Home | Users | Outbounds |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/iphone-1-home.png" width="260" alt="Home"> | <img src="docs/screenshots/iphone-2-users.png" width="260" alt="Users"> | <img src="docs/screenshots/iphone-3-outbounds.png" width="260" alt="Outbounds"> |
 
-[Download on the App Store](https://apps.apple.com/app/id6838594447)
+### macOS
+
+<p align="center">
+  <img src="docs/screenshots/mac-1-overview.png" width="100%" alt="macOS · Home">
+</p>
 
 ## What S-UI Next Adds
 

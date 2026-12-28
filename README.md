@@ -15,19 +15,26 @@ S-UI Next 是基于 [alireza0/s-ui](https://github.com/alireza0/s-ui) 继续维�
 
 > 请只在当地法律允许的范围内使用本项目。部署配置及其承载的流量由使用者自行负责。
 
-## 截图
+## 官方客户端
 
-<p>
-  <img src="docs/screenshots/iphone-1-home.png" width="220" alt="iPhone 首页">
-  <img src="docs/screenshots/iphone-2-users.png" width="220" alt="iPhone 用户">
-  <img src="docs/screenshots/iphone-3-outbounds.png" width="220" alt="iPhone 出站">
+<p align="center">
+  <strong>SUI Next for singbox</strong> 现已在 App Store 上架。<br><br>
+  <a href="https://apps.apple.com/app/id6838594447"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/zh-cn?size=250x83" height="52" alt="在 App Store 下载"></a>
 </p>
 
-<p>
-  <img src="docs/screenshots/mac-1-overview.png" width="640" alt="Mac 概览">
-</p>
+## 界面预览
 
-[在 App Store 下载](https://apps.apple.com/app/id6838594447)
+### iPhone
+
+| 首页概览 | 用户管理 | 出站管理 |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/iphone-1-home.png" width="260" alt="首页概览"> | <img src="docs/screenshots/iphone-2-users.png" width="260" alt="用户管理"> | <img src="docs/screenshots/iphone-3-outbounds.png" width="260" alt="出站管理"> |
+
+### macOS
+
+<p align="center">
+  <img src="docs/screenshots/mac-1-overview.png" width="100%" alt="macOS · 首页概览">
+</p>
 
 ## S-UI Next 增加了什么
 
